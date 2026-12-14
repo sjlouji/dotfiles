@@ -77,7 +77,8 @@ link "$DOTFILES_DIR/claude/settings.json"   "$HOME/.claude/settings.json"
 # Claude Desktop MCP config
 CLAUDE_DESKTOP_DIR="$HOME/Library/Application Support/Claude"
 mkdir -p "$CLAUDE_DESKTOP_DIR"
-link "$DOTFILES_DIR/claude/mcp.json" "$CLAUDE_DESKTOP_DIR/claude_desktop_config.json"
+# disabled: mcp.json has // comments (invalid JSON) and drops Desktop prefs — use setup-mcp instead
+# link "$DOTFILES_DIR/claude/mcp.json" "$CLAUDE_DESKTOP_DIR/claude_desktop_config.json"
 
 # ── VS Code ───────────────────────────────────────────────────────────────────
 VSCODE_DIR="$HOME/Library/Application Support/Code/User"

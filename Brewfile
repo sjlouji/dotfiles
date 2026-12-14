@@ -16,6 +16,14 @@ brew "fd"               # fast file finder
 brew "bat"              # better cat with syntax highlighting
 brew "eza"              # better ls with icons and git status
 brew "delta"            # better git diffs with syntax highlighting
+brew "starship"         # fast cross-shell prompt
+brew "gitleaks"         # scan repos for leaked secrets
+brew "lazydocker"       # terminal UI for docker
+brew "libpq"            # psql client without a postgres server
+brew "node"             # latest Node (mise handles per-project pins)
+brew "python@3"         # latest Python
+brew "uv"               # fast Python package/project manager
+brew "pipx"             # install Python CLIs in isolation
 brew "tree"             # show folder structure as a tree
 brew "zoxide"           # smarter cd — jumps to frecent directories
 brew "gum"              # pretty prompts and spinners for shell scripts
@@ -50,7 +58,8 @@ brew "switchaudio-osx"  # switch audio output devices from terminal
 # ── Apps ──────────────────────────────────────────────────────────────────────
 
 # Editors & Terminals
-cask "visual-studio-code"           # primary editor
+cask "visual-studio-code"           # editor for projects
+cask "zed"                          # default app for text/config/source files
 
 # Design & Product
 cask "figma"                        # UI/UX design — essential for product work

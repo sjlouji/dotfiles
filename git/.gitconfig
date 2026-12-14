@@ -5,7 +5,7 @@
 # =============================================================================
 
 [core]
-  editor        = code --wait
+  editor        = zed --wait
   pager         = delta
   excludesFile  = ~/.dotfiles/git/.gitignore_global
   autocrlf      = input
@@ -31,6 +31,9 @@
 
 [fetch]
   prune = true
+
+[rerere]
+  enabled = true             # remember conflict resolutions
 
 [merge]
   conflictstyle = zdiff3

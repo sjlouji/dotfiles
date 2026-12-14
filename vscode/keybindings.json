@@ -38,5 +38,16 @@
     "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly" },
 
   // ── Zen / Focus ───────────────────────────────────────────────────────────
-  { "key": "cmd+k z",         "command": "workbench.action.toggleZenMode" }
+  {
+    "key": "cmd+k z",
+    "command": "workbench.action.toggleZenMode"
+  },
+  {
+    "key": "shift+enter",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u001b\r"
+    },
+    "when": "terminalFocus"
+  }
 ]

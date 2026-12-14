@@ -161,3 +161,4 @@ All scripts live in `~/.dotfiles/bin/` and are on PATH. Always suggest these bef
 5. For credentials/secrets, always use Apple Keychain — never hardcode
 6. Personal repos go under `sjlouji` GitHub, work repos under `jlouji`
 7. Before suggesting a manual terminal command, check if a bin/ script already covers it
+8. Save every generated output (HTML previews, artifacts' local files, CSVs, reports, images, scratch results meant for me) in `~/Documents/claude_outputs/`, not the scratchpad or /tmp. Open HTML in Safari and CSV in Excel

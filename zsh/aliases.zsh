@@ -11,10 +11,10 @@ alias -- -='cd -'                    # go back to previous dir
 
 # ── ls → eza ─────────────────────────────────────────────────────────────────
 if command -v eza &>/dev/null; then
-  alias ls='eza --icons --group-directories-first'
-  alias ll='eza -la --icons --group-directories-first --git'
-  alias lt='eza --tree --icons --level=2'
-  alias lta='eza --tree --icons --level=3 --all'
+  alias ls='eza --group-directories-first'
+  alias ll='eza -la --group-directories-first --git'
+  alias lt='eza --tree --level=2'
+  alias lta='eza --tree --level=3 --all'
 else
   alias ls='ls -G'
   alias ll='ls -lahG'
@@ -97,3 +97,6 @@ alias timer='echo "Timer started. Stop with Ctrl-D." && date && time cat && date
 alias rm='trash'                      # use our safe trash script instead of rm
 alias cp='cp -iv'                     # confirm overwrites
 alias mv='mv -iv'                     # confirm overwrites
+
+# eza colours to match Claude Code (folders lavender, files white, details grey)
+export EZA_COLORS="di=1;38;2;255;255;255:fi=38;2;230;230;230:ex=38;2;230;230;230;1:ln=38;2;153;153;153:da=38;2;153;153;153:sn=38;2;153;153;153:sb=38;2;153;153;153:uu=38;2;153;153;153:gu=38;2;153;153;153"

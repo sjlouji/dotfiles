@@ -1,12 +1,23 @@
 {
-  // Claude Code / Cowork global settings
-  // Symlinked to ~/.claude/settings.json
-
+  "model": "opus",
   "theme": "dark",
-  "notifications": true,
-
+  "tui": "fullscreen",
+  "agentPushNotifEnabled": true,
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "frontend-design@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
+    "vercel@claude-plugins-official": true,
+    "slack@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "commit-commands@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true
+  },
   "permissions": {
-    // Tools Claude can use without asking each time
     "allow": [
       "Bash(git:*)",
       "Bash(brew:*)",
@@ -27,8 +38,7 @@
       "Write(*)",
       "Edit(*)"
     ],
-    // Always ask before these
-    "deny": [
+    "ask": [
       "Bash(rm:*)",
       "Bash(sudo rm:*)",
       "Bash(curl * | bash:*)"

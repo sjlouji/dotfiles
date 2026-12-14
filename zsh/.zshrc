@@ -15,7 +15,7 @@ eval "$("$BREW_PREFIX/bin/brew" shellenv)"
 # ── Oh My Zsh ─────────────────────────────────────────────────────────────────
 export ZSH="$HOME/.oh-my-zsh"
 
-ZSH_THEME="robbyrussell"           # change to your preferred theme
+ZSH_THEME=""                        # prompt comes from starship (below)
 
 # Homebrew-managed completion dirs are group-writable by design — suppress the
 # OMZ security check so it doesn't block startup on a fresh Homebrew install
@@ -30,7 +30,6 @@ export FZF_BASE="$BREW_PREFIX/opt/fzf"
 plugins=(
   git
   macos
-  z
   zsh-autosuggestions
   zsh-syntax-highlighting
   you-should-use
@@ -40,11 +39,15 @@ plugins=(
 
 source "$ZSH/oh-my-zsh.sh"
 
+# ── Prompt (starship, config: ~/.config/starship.toml) ─────────────────────────
+command -v starship &>/dev/null && eval "$(starship init zsh)"
+
 # ── PATH ──────────────────────────────────────────────────────────────────────
 export PATH="$DOTFILES_DIR/bin:$PATH"                 # custom scripts
 export PATH="$HOME/.local/bin:$PATH"                  # local user bins
 export PATH="$BREW_PREFIX/opt/curl/bin:$PATH"         # brew curl over system
 export PATH="$BREW_PREFIX/opt/git/bin:$PATH"          # brew git over system
+export PATH="$BREW_PREFIX/opt/libpq/bin:$PATH"        # psql without a full postgres
 
 # ── Mise (runtime version manager) ───────────────────────────────────────────
 if command -v mise &>/dev/null; then
@@ -66,7 +69,7 @@ export FZF_DEFAULT_COMMAND='fd --type f --hidden --follow --exclude .git'
 export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
 
 # ── Editor ────────────────────────────────────────────────────────────────────
-export EDITOR="code --wait"
+export EDITOR="zed --wait"         # quick edits in Zed; projects: `code .`
 export VISUAL="$EDITOR"
 export PAGER="bat --style=plain"
 
