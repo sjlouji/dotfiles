@@ -49,6 +49,20 @@ Keep it current. It is the single source of truth for how Claude should work wit
 
 ---
 
+## Default design system
+
+Use my design system for anything visual you make for me: pages, apps, dashboards, components, artifacts, slides, documents and designs.
+
+https://claude.ai/artifact/8pv2ZRhiJrkqC9ay44wfbp
+
+- Before designing, read its `project/README.md` and follow it. Read a component's README before building that component.
+- shadcn/ui project: follow `project/shadcn.md` and use `project/shadcn.css`. Don't load `bundle.css` or `bundle.js`.
+- Any other project: use `project/tokens.json`, `project/components/bundle.css` and `project/components/bundle.js`.
+- If a project already has its own design or brand, or I ask for another style, follow that instead.
+- If you can't open the design system, tell me. Don't guess its values.
+
+---
+
 ## Environment
 
 - **Terminal:** Mac Terminal with Oh My Zsh
@@ -161,4 +175,4 @@ All scripts live in `~/.dotfiles/bin/` and are on PATH. Always suggest these bef
 5. For credentials/secrets, always use Apple Keychain — never hardcode
 6. Personal repos go under `sjlouji` GitHub, work repos under `jlouji`
 7. Before suggesting a manual terminal command, check if a bin/ script already covers it
-8. Save every generated output (HTML previews, artifacts' local files, CSVs, reports, images, scratch results meant for me) in `~/Documents/claude_outputs/`, not the scratchpad or /tmp. Open HTML in Safari and CSV in Excel
+8. Save every generated output (HTML previews, artifacts' local files, CSVs, reports, images, scratch results meant for me) in a timestamped folder `~/Documents/claude_outputs/YYYY-MM-DD_HHMM-<short-topic>/` (one folder per task, e.g. `2026-12-14_2205-terminal-themes/`), not the scratchpad or /tmp. Open HTML in Safari and CSV in Excel
