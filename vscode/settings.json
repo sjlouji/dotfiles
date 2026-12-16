@@ -2,5 +2,6 @@
     "workbench.colorTheme": "Default Light Modern",
     "claudeCode.preferredLocation": "panel",
     "files.autoSave": "afterDelay",
-    "window.newWindowProfile": "Fruitstand"
+    "window.newWindowProfile": "Fruitstand",
+    "claudeCode.hideOnboarding": true
 }

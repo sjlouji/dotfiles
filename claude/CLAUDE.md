@@ -51,13 +51,13 @@ Keep it current. It is the single source of truth for how Claude should work wit
 
 ## Default design system
 
-Use my design system for anything visual you make for me: pages, apps, dashboards, components, artifacts, slides, documents and designs.
+Use SnowUI for anything visual you make for me: pages, apps, dashboards, components, artifacts, slides, documents and designs.
 
-https://claude.ai/artifact/8pv2ZRhiJrkqC9ay44wfbp
-
-- Before designing, read its `project/README.md` and follow it. Read a component's README before building that component.
-- shadcn/ui project: follow `project/shadcn.md` and use `project/shadcn.css`. Don't load `bundle.css` or `bundle.js`.
-- Any other project: use `project/tokens.json`, `project/components/bundle.css` and `project/components/bundle.js`.
+- Rules (colors, type, spacing, radii, effects): https://www.figma.com/design/9CLyGpBWfUYHVi07VhlELf/SnowUI-Design-System--Community-?node-id=60755-3905
+- Sample screens, light and dark pages: https://www.figma.com/design/pTTWqClVP5NPzmImOUiPn3/Snow-Dashboard-UI-Kit--Preview-?node-id=1445-10218
+- Working CSS: `~/.dotfiles/claude/snowui.css`, taken from my finance dashboard. Reuse its tokens and components, and drop the parts a page doesn't need. Its colors were sampled from the screen, so correct them if Figma gives exact values.
+- Both Figma files open in the built-in browser without signing in. Look at the sample screens before designing a new kind of page.
+- Light theme by default, with a light/dark switch on pages and apps.
 - If a project already has its own design or brand, or I ask for another style, follow that instead.
 - If you can't open the design system, tell me. Don't guess its values.
 
